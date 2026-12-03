@@ -1,5 +1,13 @@
 # Changelog
 
+## [5.8.5](https://github.com/omercnet/paseo-plugins/compare/paseo-omp-v5.8.4...paseo-omp-v5.8.5) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps:** support Paseo 0.19.0-beta.1 ([#733](https://github.com/omercnet/paseo-plugins/issues/733)) ([f5b80f2](https://github.com/omercnet/paseo-plugins/commit/f5b80f220951b49f2429bd51e2fd80d74d91c536))
+* **paseo-omp:** test nested subagents under explicit recursion ([#725](https://github.com/omercnet/paseo-plugins/issues/725)) ([5a945a4](https://github.com/omercnet/paseo-plugins/commit/5a945a48c09dcfea6f151ffb8ac3858aea8bde99))
+
 ## [5.8.4](https://github.com/omercnet/paseo-plugins/compare/paseo-omp-v5.8.3...paseo-omp-v5.8.4) (2026-12-01)
 
 
